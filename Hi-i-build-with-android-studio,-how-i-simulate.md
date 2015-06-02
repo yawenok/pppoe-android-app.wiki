@@ -1,0 +1,1 @@
+Hi i build with android studio, how i simulate
